@@ -2,9 +2,7 @@
 
 **Senior Backend Engineer** · Hanoi, Vietnam · [vietanhcao1994@gmail.com](mailto:vietanhcao1994@gmail.com)
 
-I lead a backend team and focus on payment reliability, PostgreSQL performance, and application security.
-
-I've spent 7 years in software engineering, including 5 in backend development. I've contributed to **30 production NestJS services** across lending, payments, and commodity trading.
+I lead a backend team building secure, reliable payment systems. I have 7 years of software engineering experience, including 5 in backend development.
 
 ## Tools I use
 
